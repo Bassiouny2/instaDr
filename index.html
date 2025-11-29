@@ -1,0 +1,598 @@
+    
+    <!-- Bootstrap CSS (Dynamic) -->
+    <link id="bootstrap-css" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Background Shapes -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg glass-nav fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="https://instadr.app/vuexy/img/web.png" alt="InstaDr Logo" height="40">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                            <span class="lang-en">Home</span>
+                            <span class="lang-ar d-none">الرئيسية</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pharmacies.html">
+                            <span class="lang-en">Pharmacies</span>
+                            <span class="lang-ar d-none">الصيدليات</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="medicines.html">
+                            <span class="lang-en">Medicines</span>
+                            <span class="lang-ar d-none">الأدوية</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">
+                            <span class="lang-en">Services</span>
+                            <span class="lang-ar d-none">الخدمات</span>
+                        </a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="#" id="langToggle" class="btn btn-outline-primary rounded-pill btn-sm">
+                        <i class="fas fa-globe me-1"></i> <span id="langText">العربية</span>
+                    </a>
+                    <a href="#" class="btn btn-primary-glass btn-pulse">
+                        <span class="lang-en">Get Started</span>
+                        <span class="lang-ar d-none">ابدأ الآن</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Slider) -->
+    <section class="min-vh-100 p-0 position-relative">
+        <div id="heroCarousel" class="carousel slide carousel-fade h-100" data-bs-ride="carousel" data-bs-interval="5000">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner h-100">
+                <!-- Slide 1 -->
+                <div class="carousel-item active h-100">
+                    <div class="position-absolute w-100 h-100 bg-dark opacity-40" style="z-index: 1; opacity: 0.4;"></div>
+                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1920&q=80" class="d-block w-100 h-100 object-fit-cover" style="object-fit: cover;" alt="Medical Care">
+                    <div class="carousel-caption d-none d-md-block top-50 start-50 translate-middle text-center w-75" style="z-index: 2;">
+                        <h1 class="display-3 fw-bold mb-4 text-white text-shadow">
+                            <span class="lang-en">Healthcare that Floats Around You</span>
+                            <span class="lang-ar d-none">رعاية صحية تحيط بك</span>
+                        </h1>
+                        <p class="lead mb-5 fs-3 text-white text-shadow">
+                            <span class="lang-en">Experience the future of medical access. Find pharmacies, order medicines, and book services with zero friction.</span>
+                            <span class="lang-ar d-none">جرب مستقبل الوصول الطبي. ابحث عن الصيدليات واطلب الأدوية واحجز الخدمات دون أي عناء.</span>
+                        </p>
+                        <div class="d-flex gap-3 justify-content-center">
+                            <a href="pharmacies.html" class="btn btn-primary-glass btn-lg text-white border-0">
+                                <span class="lang-en">Find Pharmacy</span>
+                                <span class="lang-ar d-none">ابحث عن صيدلية</span>
+                            </a>
+                            <a href="medicines.html" class="btn btn-outline-light rounded-pill px-4 py-3 fw-bold border-2 backdrop-blur">
+                                <span class="lang-en">Order Medicine</span>
+                                <span class="lang-ar d-none">اطلب دواء</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="carousel-item h-100">
+                    <div class="position-absolute w-100 h-100 bg-dark opacity-40" style="z-index: 1; opacity: 0.4;"></div>
+                    <img src="https://images.unsplash.com/photo-1585435557343-3b092031a831?auto=format&fit=crop&w=1920&q=80" class="d-block w-100 h-100 object-fit-cover" style="object-fit: cover;" alt="Pharmacy">
+                    <div class="carousel-caption d-none d-md-block top-50 start-50 translate-middle text-center w-75" style="z-index: 2;">
+                        <h1 class="display-3 fw-bold mb-4 text-white text-shadow">
+                            <span class="lang-en">Your Medicine, Delivered</span>
+                            <span class="lang-ar d-none">دوائك، واصل إليك</span>
+                        </h1>
+                        <p class="lead mb-5 fs-3 text-white text-shadow">
+                            <span class="lang-en">Fast, reliable, and secure delivery from top pharmacies near you.</span>
+                            <span class="lang-ar d-none">توصيل سريع وموثوق وآمن من أفضل الصيدليات القريبة منك.</span>
+                        </p>
+                        <a href="medicines.html" class="btn btn-primary-glass btn-lg text-white border-0">
+                            <span class="lang-en">Shop Now</span>
+                            <span class="lang-ar d-none">تسوق الآن</span>
+                        </a>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="carousel-item h-100">
+                    <div class="position-absolute w-100 h-100 bg-dark opacity-40" style="z-index: 1; opacity: 0.4;"></div>
+                    <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1920&q=80" class="d-block w-100 h-100 object-fit-cover" style="object-fit: cover;" alt="Doctors">
+                    <div class="carousel-caption d-none d-md-block top-50 start-50 translate-middle text-center w-75" style="z-index: 2;">
+                        <h1 class="display-3 fw-bold mb-4 text-white text-shadow">
+                            <span class="lang-en">Expert Care, Anytime</span>
+                            <span class="lang-ar d-none">رعاية متخصصة، في أي وقت</span>
+                        </h1>
+                        <p class="lead mb-5 fs-3 text-white text-shadow">
+                            <span class="lang-en">Connect with certified doctors and specialists from the comfort of your home.</span>
+                            <span class="lang-ar d-none">تواصل مع أطباء ومتخصصين معتمدين من راحة منزلك.</span>
+                        </p>
+                        <a href="services.html" class="btn btn-primary-glass btn-lg text-white border-0">
+                            <span class="lang-en">Book Service</span>
+                            <span class="lang-ar d-none">احجز خدمة</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 mb-3">Why Choose InstaDr?</h2>
+                <p class="text-muted lead">We bring healthcare to your doorstep with style and speed.</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card feature-card" data-tilt>
+                        <div class="feature-icon text-primary">
+                            <i class="fas fa-search-location"></i>
+                        </div>
+                        <h3>Smart Search</h3>
+                        <p class="text-muted">Locate the nearest pharmacies with real-time inventory checks.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card feature-card" data-tilt>
+                        <div class="feature-icon text-secondary">
+                            <i class="fas fa-pills"></i>
+                        </div>
+                        <h3>Instant Orders</h3>
+                        <p class="text-muted">Upload your prescription and get medicines delivered in minutes.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="glass-card feature-card" data-tilt>
+                        <div class="feature-icon text-accent">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Secure & Safe</h3>
+                        <p class="text-muted">Your health data is encrypted and protected with top-tier security.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-5 position-relative">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 mb-3">
+                    <span class="lang-en">What Our Users Say</span>
+                    <span class="lang-ar d-none">آراء المستخدمين</span>
+                </h2>
+                <p class="text-muted lead">
+                    <span class="lang-en">Trusted by thousands of happy patients.</span>
+                    <span class="lang-ar d-none">موثوق به من قبل الآلاف من المرضى السعداء.</span>
+                </p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card p-4 h-100">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=100&q=80" class="rounded-circle me-3" style="width: 50px; height: 50px; object-fit: cover;" alt="User">
+                            <div>
+                                <h5 class="mb-0">
+                                    <span class="lang-en">Ahmed Ali</span>
+                                    <span class="lang-ar d-none">أحمد علي</span>
+                                </h5>
+                                <small class="text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></small>
+                            </div>
+                        </div>
+                        <p class="text-muted">
+                            <span class="lang-en">"InstaDr saved me so much time. I ordered my medicine and it arrived in 30 minutes!"</span>
+                            <span class="lang-ar d-none">"وفر لي InstaDr الكثير من الوقت. طلبت دوائي ووصل في 30 دقيقة!"</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card p-4 h-100">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" class="rounded-circle me-3" style="width: 50px; height: 50px; object-fit: cover;" alt="User">
+                            <div>
+                                <h5 class="mb-0">
+                                    <span class="lang-en">Sara Mohamed</span>
+                                    <span class="lang-ar d-none">سارة محمد</span>
+                                </h5>
+                                <small class="text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></small>
+                            </div>
+                        </div>
+                        <p class="text-muted">
+                            <span class="lang-en">"The doctor consultation was smooth and professional. Highly recommended app."</span>
+                            <span class="lang-ar d-none">"كانت استشارة الطبيب سلسة ومهنية. تطبيق موصى به للغاية."</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="glass-card p-4 h-100">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=100&q=80" class="rounded-circle me-3" style="width: 50px; height: 50px; object-fit: cover;" alt="User">
+                            <div>
+                                <h5 class="mb-0">
+                                    <span class="lang-en">Mona Ezzat</span>
+                                    <span class="lang-ar d-none">منى عزت</span>
+                                </h5>
+                                <small class="text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></small>
+                            </div>
+                        </div>
+                        <p class="text-muted">
+                            <span class="lang-en">"Great design and very easy to use. I love the floating animations!"</span>
+                            <span class="lang-ar d-none">"تصميم رائع وسهل الاستخدام للغاية. أحب الرسوم المتحركة العائمة!"</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center mb-5" data-aos="fade-up">
+                        <h2 class="display-5 mb-3">
+                            <span class="lang-en">Frequently Asked Questions</span>
+                            <span class="lang-ar d-none">الأسئلة الشائعة</span>
+                        </h2>
+                    </div>
+                    
+                    <div class="accordion glass-card overflow-hidden" id="faqAccordion" data-aos="fade-up">
+                        <div class="accordion-item bg-transparent border-0 border-bottom">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-transparent shadow-none collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    <span class="lang-en">How do I order medicine?</span>
+                                    <span class="lang-ar d-none">كيف أطلب الدواء؟</span>
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    <span class="lang-en">Simply search for the medicine in our "Medicines" section, add it to your request, and checkout. You can also upload a prescription.</span>
+                                    <span class="lang-ar d-none">ببساطة ابحث عن الدواء في قسم "الأدوية"، أضفه إلى طلبك، وقم بالدفع. يمكنك أيضًا تحميل وصفة طبية.</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-0 border-bottom">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-transparent shadow-none collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    <span class="lang-en">Is my data secure?</span>
+                                    <span class="lang-ar d-none">هل بياناتي آمنة؟</span>
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    <span class="lang-en">Yes, we use end-to-end encryption to protect your personal and medical data.</span>
+                                    <span class="lang-ar d-none">نعم، نستخدم التشفير التام لحماية بياناتك الشخصية والطبية.</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-0">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-transparent shadow-none collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    <span class="lang-en">Can I book a home visit?</span>
+                                    <span class="lang-ar d-none">هل يمكنني حجز زيارة منزلية؟</span>
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    <span class="lang-en">Absolutely! Go to the "Services" page and select "Home Nursing" or "Lab Tests" to book a home visit.</span>
+                                    <span class="lang-ar d-none">بالتأكيد! اذهب إلى صفحة "الخدمات" واختر "تمريض منزلي" أو "تحاليل" لحجز زيارة منزلية.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Preview Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-end mb-5" data-aos="fade-right">
+                <div>
+                    <h2 class="display-5 mb-2">
+                        <span class="lang-en">Health Tips</span>
+                        <span class="lang-ar d-none">نصائح صحية</span>
+                    </h2>
+                    <p class="text-muted lead mb-0">
+                        <span class="lang-en">Stay healthy with our latest articles.</span>
+                        <span class="lang-ar d-none">حافظ على صحتك مع أحدث مقالاتنا.</span>
+                    </p>
+                </div>
+                <a href="#" class="btn btn-outline-primary rounded-pill">
+                    <span class="lang-en">View All</span>
+                    <span class="lang-ar d-none">عرض الكل</span>
+                </a>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="fade-up">
+                    <div class="glass-card h-100 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=400&q=80" class="img-fluid w-100" style="height: 200px; object-fit: cover;" alt="Blog">
+                        <div class="p-4">
+                            <span class="badge bg-primary bg-opacity-10 text-primary mb-2">
+                                <span class="lang-en">Nutrition</span>
+                                <span class="lang-ar d-none">تغذية</span>
+                            </span>
+                            <h5>
+                                <span class="lang-en">5 Foods for Immunity</span>
+                                <span class="lang-ar d-none">5 أطعمة للمناعة</span>
+                            </h5>
+                            <a href="#" class="text-decoration-none stretched-link">
+                                <span class="lang-en">Read More <i class="fas fa-arrow-right small ms-1"></i></span>
+                                <span class="lang-ar d-none">اقرأ المزيد <i class="fas fa-arrow-left small ms-1"></i></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card h-100 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=400&q=80" class="img-fluid w-100" style="height: 200px; object-fit: cover;" alt="Blog">
+                        <div class="p-4">
+                            <span class="badge bg-accent bg-opacity-10 text-accent mb-2">
+                                <span class="lang-en">Fitness</span>
+                                <span class="lang-ar d-none">لياقة</span>
+                            </span>
+                            <h5>
+                                <span class="lang-en">Home Workout Guide</span>
+                                <span class="lang-ar d-none">دليل التمارين المنزلية</span>
+                            </h5>
+                            <a href="#" class="text-decoration-none stretched-link">
+                                <span class="lang-en">Read More <i class="fas fa-arrow-right small ms-1"></i></span>
+                                <span class="lang-ar d-none">اقرأ المزيد <i class="fas fa-arrow-left small ms-1"></i></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card h-100 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1493836512294-502baa1986e2?auto=format&fit=crop&w=400&q=80" class="img-fluid w-100" style="height: 200px; object-fit: cover;" alt="Blog">
+                        <div class="p-4">
+                            <span class="badge bg-success bg-opacity-10 text-success mb-2">
+                                <span class="lang-en">Mental Health</span>
+                                <span class="lang-ar d-none">صحة نفسية</span>
+                            </span>
+                            <h5>
+                                <span class="lang-en">Stress Management</span>
+                                <span class="lang-ar d-none">إدارة التوتر</span>
+                            </h5>
+                            <a href="#" class="text-decoration-none stretched-link">
+                                <span class="lang-en">Read More <i class="fas fa-arrow-right small ms-1"></i></span>
+                                <span class="lang-ar d-none">اقرأ المزيد <i class="fas fa-arrow-left small ms-1"></i></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="glass-card h-100 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1520206183501-b80df610434f?auto=format&fit=crop&w=400&q=80" class="img-fluid w-100" style="height: 200px; object-fit: cover;" alt="Blog">
+                        <div class="p-4">
+                            <span class="badge bg-warning bg-opacity-10 text-warning mb-2">
+                                <span class="lang-en">Lifestyle</span>
+                                <span class="lang-ar d-none">نمط الحياة</span>
+                            </span>
+                            <h5>
+                                <span class="lang-en">Better Sleep Habits</span>
+                                <span class="lang-ar d-none">عادات نوم أفضل</span>
+                            </h5>
+                            <a href="#" class="text-decoration-none stretched-link">
+                                <span class="lang-en">Read More <i class="fas fa-arrow-right small ms-1"></i></span>
+                                <span class="lang-ar d-none">اقرأ المزيد <i class="fas fa-arrow-left small ms-1"></i></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-5 mb-5">
+        <div class="container">
+            <div class="glass-card p-5 text-center position-relative overflow-hidden" data-aos="zoom-in">
+                <div class="position-relative z-2">
+                    <h2 class="display-4 mb-4">
+                        <span class="lang-en">Ready to Float?</span>
+                        <span class="lang-ar d-none">جاهز للتحليق؟</span>
+                    </h2>
+                    <p class="lead mb-4">
+                        <span class="lang-en">Join thousands of users experiencing the new standard of healthcare.</span>
+                        <span class="lang-ar d-none">انضم إلى الآلاف من المستخدمين الذين يجربون المعيار الجديد للرعاية الصحية.</span>
+                    </p>
+                    <a href="#" class="btn btn-primary-glass btn-lg btn-pulse">
+                        <span class="lang-en">Download App Now</span>
+                        <span class="lang-ar d-none">حمل التطبيق الآن</span>
+                    </a>
+                </div>
+                <!-- Decorative circles -->
+                <div class="position-absolute top-0 start-0 translate-middle bg-primary opacity-10 rounded-circle" style="width: 300px; height: 300px;"></div>
+                <div class="position-absolute bottom-0 end-0 translate-middle bg-secondary opacity-10 rounded-circle" style="width: 300px; height: 300px;"></div>
+            </div>
+            
+            <!-- Newsletter Form -->
+            <div class="row justify-content-center mt-5" data-aos="fade-up">
+                <div class="col-md-6">
+                    <div class="glass-card p-4 text-center">
+                        <h4 class="mb-3">
+                            <span class="lang-en">Subscribe to our Newsletter</span>
+                            <span class="lang-ar d-none">اشترك في نشرتنا الإخبارية</span>
+                        </h4>
+                        <div class="input-group">
+                            <input type="email" class="form-control border-0 bg-white bg-opacity-50" placeholder="Enter your email">
+                            <button class="btn btn-primary-glass">
+                                <span class="lang-en">Subscribe</span>
+                                <span class="lang-ar d-none">اشترك</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pt-5 pb-4 bg-white bg-opacity-50 glass-nav mt-auto">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <a href="index.html" class="d-inline-block mb-3">
+                        <img src="https://instadr.app/vuexy/img/web.png" alt="InstaDr" height="35">
+                    </a>
+                    <p class="text-muted small mb-4">
+                        <span class="lang-en">Your trusted partner in healthcare. We connect you with the best pharmacies and doctors in the region.</span>
+                        <span class="lang-ar d-none">شريكك الموثوق في الرعاية الصحية. نربطك بأفضل الصيدليات والأطباء في المنطقة.</span>
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-primary"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-primary"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-primary"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-primary"><i class="fab fa-linkedin fa-lg"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="mb-3 text-primary">
+                        <span class="lang-en">Quick Links</span>
+                        <span class="lang-ar d-none">روابط سريعة</span>
+                    </h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-muted text-decoration-none hover-primary">
+                            <span class="lang-en">Home</span>
+                            <span class="lang-ar d-none">الرئيسية</span>
+                        </a></li>
+                        <li class="mb-2"><a href="pharmacies.html" class="text-muted text-decoration-none hover-primary">
+                            <span class="lang-en">Pharmacies</span>
+                            <span class="lang-ar d-none">الصيدليات</span>
+                        </a></li>
+                        <li class="mb-2"><a href="medicines.html" class="text-muted text-decoration-none hover-primary">
+                            <span class="lang-en">Medicines</span>
+                            <span class="lang-ar d-none">الأدوية</span>
+                        </a></li>
+                        <li class="mb-2"><a href="services.html" class="text-muted text-decoration-none hover-primary">
+                            <span class="lang-en">Services</span>
+                            <span class="lang-ar d-none">الخدمات</span>
+                        </a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="mb-3 text-primary">
+                        <span class="lang-en">Contact Us</span>
+                        <span class="lang-ar d-none">اتصل بنا</span>
+                    </h5>
+                    <ul class="list-unstyled text-muted small">
+                        <li class="mb-3 d-flex align-items-start">
+                            <i class="fas fa-map-marker-alt mt-1 me-2 text-primary"></i>
+                            <span>
+                                <span class="lang-en">123 Healthcare Ave, Cairo, Egypt</span>
+                                <span class="lang-ar d-none">123 شارع الرعاية الصحية، القاهرة، مصر</span>
+                            </span>
+                        </li>
+                        <li class="mb-3 d-flex align-items-center">
+                            <i class="fas fa-phone-alt me-2 text-primary"></i>
+                            <span>+20 123 456 7890</span>
+                        </li>
+                        <li class="mb-3 d-flex align-items-center">
+                            <i class="fas fa-envelope me-2 text-primary"></i>
+                            <span>support@instadr.app</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="mb-3 text-primary">
+                        <span class="lang-en">Download App</span>
+                        <span class="lang-ar d-none">حمل التطبيق</span>
+                    </h5>
+                    <p class="text-muted small mb-3">
+                        <span class="lang-en">Get the app for the best experience.</span>
+                        <span class="lang-ar d-none">احصل على التطبيق لأفضل تجربة.</span>
+                    </p>
+                    <div class="d-flex flex-column gap-2">
+                        <a href="#" class="btn btn-dark btn-sm text-start d-flex align-items-center">
+                            <i class="fab fa-apple fa-2x me-3"></i>
+                            <div>
+                                <small class="d-block" style="font-size: 0.7rem;">Download on the</small>
+                                <span class="fw-bold">App Store</span>
+                            </div>
+                        </a>
+                        <a href="#" class="btn btn-dark btn-sm text-start d-flex align-items-center">
+                            <i class="fab fa-google-play fa-2x me-3"></i>
+                            <div>
+                                <small class="d-block" style="font-size: 0.7rem;">Get it on</small>
+                                <span class="fw-bold">Google Play</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-4 border-secondary opacity-25">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0 text-muted small">
+                        &copy; 2025 InstaDr. <span class="lang-en">All rights reserved.</span><span class="lang-ar d-none">جميع الحقوق محفوظة.</span>
+                    </p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="privacy-policy.html" class="text-muted small text-decoration-none me-3">
+                        <span class="lang-en">Privacy Policy</span>
+                        <span class="lang-ar d-none">سياسة الخصوصية</span>
+                    </a>
+                    <a href="terms-of-service.html" class="text-muted small text-decoration-none">
+                        <span class="lang-en">Terms of Service</span>
+                        <span class="lang-ar d-none">شروط الخدمة</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
